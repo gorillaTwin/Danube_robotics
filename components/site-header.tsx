@@ -15,7 +15,7 @@ export function SiteHeader() {
       <header className="sticky top-0 z-50 w-full border-b bg-[#184c7c]">
         <div className="container flex h-16 items-center px-4 md:px-6">
           <Link href="/" className="flex items-center space-x-2 pl-0 md:pl-4">
-            <span className="text-2xl font-bold text-white">DANUBE ROBOTICS</span>
+            <img src="/logo.png" alt="Danube Robotics" className="h-12 w-auto rounded-sm" />
           </Link>
 
           {/* Desktop Navigation */}

@@ -1,6 +1,13 @@
 import { SiteHeader } from "@/components/site-header"
 import { SiteFooter } from "@/components/site-footer"
 import { LanguageProvider } from "@/contexts/LanguageContext"
+import "./globals.css"
+
+export const metadata = {
+  title: "Danube Robotics",
+  description:
+    "Affordable intelligent mobile robots for parking lots, hotels and restaurants. Team in Belgrade, Serbia and Tübingen, Germany.",
+}
 
 export default function RootLayout({
   children,
@@ -23,11 +30,3 @@ export default function RootLayout({
     </html>
   )
 }
-
-
-
-import './globals.css'
-
-export const metadata = {
-      generator: 'v0.dev'
-    };
