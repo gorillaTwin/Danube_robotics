@@ -10,23 +10,10 @@ export default function Home() {
           <h1 className="text-4xl font-bold">{t('home.title')}</h1>
         </div>
         <div className="container mx-auto px-4 md:px-6 py-8 max-w-5xl">
-          <div className="space-y-6">
-            <p className="text-lg leading-relaxed">
+          <div className="space-y-4">
+            <p className="text-2xl font-semibold leading-relaxed">
               {t('home.description')}
             </p>
-
-            {/* Image Section */}
-            <div className="my-8 md:my-12">
-              <div className="relative aspect-video w-full overflow-hidden rounded-xl">
-                <img
-                  src="https://hebbkx1anhila5yf.public.blob.vercel-storage.com/image-b2qxdVX15Eu4UGzsLaHrt7fmelAdft.png"
-                  alt="MILI Robot navigating in a parking garage with LED path visualization"
-                  className="w-full h-full object-cover"
-                />
-              </div>
-              <h2 className="mt-4 text-xl font-semibold">{t('home.image.caption')}</h2>
-            </div>
-
             <p className="text-lg leading-relaxed">
               {t('home.additional')}
             </p>

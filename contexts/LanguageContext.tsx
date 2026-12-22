@@ -37,12 +37,11 @@ export const LanguageProvider: React.FC<{ children: ReactNode }> = ({ children }
       product: "Product",
       software: "Software",
       contact: "Contact",
-      "home.title": "MILI",
+      "home.title": "Danube Robotics",
       "home.description":
-        "Our main product is MILI, an autonomous robot designed for charging electric vehicles in parking lots. The robot is equipped with advanced sensors for navigation and collision avoidance, along with a built-in charging system and battery storage.",
-      "home.image.caption": "EVAR, robot that is our inspiration, in action",
+        "We make affordable mobile robots for hotels, restaurants and parking lots.",
       "home.additional":
-        "MILI can operate 24/7, moving between parked vehicles to provide charging services on demand. Its compact design allows it to navigate tight spaces, while its robust construction ensures reliability in various weather conditions.",
+        "Our robots carry out inspections, deliver items, and bring EV charging to places where no chargers are installed.",
       "about.title": "About us",
       "about.description":
         "Danube robotics makes robots for charging electric vehicles. It is currently working on MILI, a robot for charging electric cars at parking lots. Adding an electric charger at every parking spot is expensive. It is just easier to let a robot roam and charge cars in the parking lot. Once demand rises, another robot is added to the parking lot without a need for electrical layout or permitting. We aim to help expand available infrastructure for drivers. As this is one of the largest reasons why people hesitate to buy an EV.",
@@ -103,12 +102,11 @@ export const LanguageProvider: React.FC<{ children: ReactNode }> = ({ children }
       product: "Proizvod",
       software: "Softver",
       contact: "Kontakt",
-      "home.title": "MILI",
+      "home.title": "Danube Robotics",
       "home.description":
-        "Naš glavni proizvod je MILI, autonomni robot dizajniran za punjenje električnih vozila na parkiralištima. Robot je opremljen naprednim senzorima za navigaciju i izbegavanje sudara, zajedno sa ugrađenim sistemom za punjenje i skladištenjem baterija.",
-      "home.image.caption": "MILI Robot u akciji",
+        "Pravimo pristupačne mobilne robote za hotele, restorane i parkinge.",
       "home.additional":
-        "MILI može da radi 24/7, krećući se između parkiranih vozila kako bi pružio usluge punjenja na zahtev. Njegov kompaktan dizajn mu omogućava da se kreće u uskim prostorima, dok njegova robusna konstrukcija osigurava pouzdanost u različitim vremenskim uslovima.",
+        "Naši roboti obavljaju inspekcije, dostavljaju predmete i omogućavaju punjenje električnih automobila tamo gde nema instaliranih punjača.",
       "about.title": "O nama",
       "about.description":
         "Danube robotics pravi robote za punjenje električnih vozila. Trenutno radi na MILI-ju, robotu za punjenje električnih automobila na parkiralištima. Dodavanje električnog punjača na svako parking mesto je skupo. Mnogo je lakše pustiti robota da se kreće i puni automobile na parkingu. Kada potražnja poraste, još jedan robot se dodaje na parking bez potrebe za električnim instalacijama ili dozvolama. Cilj nam je da pomognemo u proširenju dostupne infrastrukture za vozače. Ovo je jedan od najvećih razloga zašto ljudi oklevaju da kupe električno vozilo.",

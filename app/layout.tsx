@@ -6,7 +6,7 @@ import "./globals.css"
 export const metadata = {
   title: "Danube Robotics",
   description:
-    "Affordable intelligent mobile robots for parking lots, hotels and restaurants. Team in Belgrade, Serbia and Tübingen, Germany.",
+    "We make affordable mobile robots for hotels, restaurants and parking lots. Our robots carry out inspections, deliver items, and bring EV charging to places where no chargers are installed.",
 }
 
 export default function RootLayout({
