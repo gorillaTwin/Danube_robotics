@@ -60,14 +60,14 @@ export const LanguageProvider: React.FC<{ children: ReactNode }> = ({ children }
       "about.autonomy.description": "The robot is autonomous. It handles obstacles and stops on time.",
       "product.title": "Product",
       "product.description":
-        "Our main product is MILI, an autonomous robot designed for charging electric vehicles in parking lots. The robot is equipped with advanced sensors for navigation and collision avoidance, along with a built-in charging system and battery storage.",
-      "product.image.caption": "EVAR, a similar Robot to ours in Action",
+        "KILO is our concept for a mobile EV charging robot. It is designed to drive through a parking garage on its own, find the car that needs charging and bring the charger to it, so no fixed charging stations have to be installed.",
+      "product.image.caption": "Concept: KILO driving through a parking garage",
       "product.additional":
-        "MILI can operate 24/7, moving between parked vehicles to provide charging services on demand. Its compact design allows it to navigate tight spaces, while its robust construction ensures reliability in various weather conditions.",
+        "KILO is in development. The images on this page are concept visualizations, not photos of a finished product.",
       "software.title": "Software",
       "software.description":
         "Our software platform manages the entire charging ecosystem. It includes a user-friendly mobile app for customers to request charging services and monitor their charging status, as well as a sophisticated backend system for robot navigation and fleet management.",
-      "software.video.caption": "Watch a similar Autonomous Charging Robot in Action",
+      "software.video.caption": "Concept: how KILO's navigation sees the garage and plans its route",
       "software.additional":
         "The system handles payment processing, scheduling, and real-time tracking of charging robots. Our AI-powered navigation ensures efficient pathfinding and optimal charging routes throughout the parking facility.",
       "software.features": "Our software handles:",
@@ -125,14 +125,14 @@ export const LanguageProvider: React.FC<{ children: ReactNode }> = ({ children }
       "about.autonomy.description": "Robot je autonoman. Upravlja preprekama i zaustavlja se na vreme.",
       "product.title": "Proizvod",
       "product.description":
-        "Naš glavni proizvod je MILI, autonomni robot dizajniran za punjenje električnih vozila na parkiralištima. Robot je opremljen naprednim senzorima za navigaciju i izbegavanje sudara, zajedno sa ugrađenim sistemom za punjenje i skladištenjem baterija.",
-      "product.image.caption": "MILI Robot u akciji",
+        "KILO je naš koncept mobilnog robota za punjenje električnih automobila. Zamišljen je da sam vozi kroz garažu, pronađe automobil kome treba punjenje i dovede punjač do njega, bez ugradnje fiksnih punjača.",
+      "product.image.caption": "Koncept: KILO u vožnji kroz garažu",
       "product.additional":
-        "MILI može da radi 24/7, krećući se između parkiranih vozila kako bi pružio usluge punjenja na zahtev. Njegov kompaktan dizajn mu omogućava da se kreće u uskim prostorima, dok njegova robusna konstrukcija osigurava pouzdanost u različitim vremenskim uslovima.",
+        "KILO je u razvoju. Slike na ovoj stranici su vizuelizacije koncepta, ne fotografije gotovog proizvoda.",
       "software.title": "Softver",
       "software.description":
         "Naša softverska platforma upravlja celim ekosistemom punjenja. Uključuje aplikaciju za mobilne uređaje prilagođenu korisnicima za zahtevanje usluga punjenja i praćenje statusa punjenja, kao i sofisticirani backend sistem za navigaciju robota i upravljanje flotom.",
-      "software.video.caption": "Pogledajte jednog takvog autonomnog robota za punjenje u akciji",
+      "software.video.caption": "Koncept: kako navigacija robota KILO vidi garažu i planira putanju",
       "software.additional":
         "Sistem upravlja obradom plaćanja, zakazivanjem i praćenjem robota za punjenje u realnom vremenu. Naša AI-pogonjena navigacija osigurava efikasno pronalaženje putanja i optimalne rute punjenja kroz parking objekat.",
       "software.features": "Naš softver upravlja:",

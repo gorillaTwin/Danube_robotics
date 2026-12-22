@@ -16,10 +16,10 @@ export default function ProductPage() {
 
             {/* Image Section */}
             <div className="my-12">
-              <div className="relative aspect-video w-full overflow-hidden rounded-xl">
+              <div className="relative aspect-[3/2] w-full overflow-hidden rounded-xl">
                 <img
-                  src="https://hebbkx1anhila5yf.public.blob.vercel-storage.com/image-b2qxdVX15Eu4UGzsLaHrt7fmelAdft.png"
-                  alt="MILI Robot navigating in a parking garage with LED path visualization"
+                  src="/kilo-driving.jpg"
+                  alt={t("product.image.caption")}
                   className="w-full h-full object-cover"
                 />
               </div>
