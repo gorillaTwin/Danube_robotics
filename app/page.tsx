@@ -17,6 +17,17 @@ export default function Home() {
             <p className="text-lg leading-relaxed">
               {t('home.additional')}
             </p>
+
+            <figure className="my-8 md:my-12">
+              <div className="relative aspect-[3/2] w-full overflow-hidden rounded-xl">
+                <img
+                  src="/kilo-concept.jpg"
+                  alt={t('home.image.caption')}
+                  className="w-full h-full object-cover"
+                />
+              </div>
+              <figcaption className="mt-3 text-base text-gray-600">{t('home.image.caption')}</figcaption>
+            </figure>
           </div>
         </div>
       </main>

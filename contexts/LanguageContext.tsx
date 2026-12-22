@@ -42,6 +42,7 @@ export const LanguageProvider: React.FC<{ children: ReactNode }> = ({ children }
         "We make affordable mobile robots for hotels, restaurants and parking lots.",
       "home.additional":
         "Our robots carry out inspections, deliver items, and bring EV charging to places where no chargers are installed.",
+      "home.image.caption": "Concept: KILO mobile EV charging robot",
       "about.title": "About us",
       "about.description":
         "Danube robotics makes robots for charging electric vehicles. It is currently working on MILI, a robot for charging electric cars at parking lots. Adding an electric charger at every parking spot is expensive. It is just easier to let a robot roam and charge cars in the parking lot. Once demand rises, another robot is added to the parking lot without a need for electrical layout or permitting. We aim to help expand available infrastructure for drivers. As this is one of the largest reasons why people hesitate to buy an EV.",
@@ -107,6 +108,7 @@ export const LanguageProvider: React.FC<{ children: ReactNode }> = ({ children }
         "Pravimo pristupačne mobilne robote za hotele, restorane i parkinge.",
       "home.additional":
         "Naši roboti obavljaju inspekcije, dostavljaju predmete i omogućavaju punjenje električnih automobila tamo gde nema instaliranih punjača.",
+      "home.image.caption": "Koncept: KILO, mobilni robot za punjenje električnih automobila",
       "about.title": "O nama",
       "about.description":
         "Danube robotics pravi robote za punjenje električnih vozila. Trenutno radi na MILI-ju, robotu za punjenje električnih automobila na parkiralištima. Dodavanje električnog punjača na svako parking mesto je skupo. Mnogo je lakše pustiti robota da se kreće i puni automobile na parkingu. Kada potražnja poraste, još jedan robot se dodaje na parking bez potrebe za električnim instalacijama ili dozvolama. Cilj nam je da pomognemo u proširenju dostupne infrastrukture za vozače. Ovo je jedan od najvećih razloga zašto ljudi oklevaju da kupe električno vozilo.",
