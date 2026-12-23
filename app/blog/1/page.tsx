@@ -6,7 +6,7 @@ const blogPost = {
   date: "2023-06-15",
   author: "Marko Pavlović",
   content: `
-    <p>The electric vehicle (EV) revolution is well underway, with more and more drivers making the switch to eco-friendly transportation. However, one significant hurdle remains: the availability and convenience of charging infrastructure. At Danube Robotics, we're tackling this challenge head-on with our innovative solution: MILI, the mobile charging robot.</p>
+    <p>The electric vehicle (EV) revolution is well underway, with more and more drivers making the switch to eco-friendly transportation. However, one significant hurdle remains: the availability and convenience of charging infrastructure. At Drina Robotics, we're tackling this challenge head-on with our innovative solution: MILI, the mobile charging robot.</p>
 
     <h2>The Challenge of EV Charging Infrastructure</h2>
     <p>Traditional EV charging solutions often involve installing fixed charging stations at designated parking spots. While this approach works, it comes with several drawbacks:</p>

@@ -6,7 +6,7 @@ const blogPost = {
   date: "2024-02-15",
   author: "Marko Pavlović",
   content: `
-    <p>At Danube Robotics, we're constantly exploring ways to enhance MILI's performance and capabilities. One crucial aspect of our autonomous charging robot is its vision system, which relies on high-quality cameras for navigation and obstacle detection. In this post, we'll discuss our top 5 picks for smartphone-grade cameras that could potentially be integrated into MILI's design, with two cameras in front, one in back, and one on each side.</p>
+    <p>At Drina Robotics, we're constantly exploring ways to enhance MILI's performance and capabilities. One crucial aspect of our autonomous charging robot is its vision system, which relies on high-quality cameras for navigation and obstacle detection. In this post, we'll discuss our top 5 picks for smartphone-grade cameras that could potentially be integrated into MILI's design, with two cameras in front, one in back, and one on each side.</p>
 
     <h2>Why Smartphone Cameras?</h2>
     <p>Smartphone cameras offer an excellent balance of image quality, size, and cost-effectiveness. They're designed to perform well in various lighting conditions and are optimized for computational photography, making them ideal for computer vision applications. When paired with NVIDIA hardware for processing, these cameras can provide MILI with the visual acuity it needs to navigate complex parking environments safely and efficiently.</p>

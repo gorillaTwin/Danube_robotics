@@ -132,7 +132,7 @@ export default function LetterOfIntentPage() {
                   <div className="space-y-4 text-sm">
                     <p>
                       This Letter of Intent ("LOI") is not legally binding and serves only as an expression of interest
-                      to purchase MILI robots from Danube Robotics, subject to the following conditions:
+                      to purchase MILI robots from Drina Robotics, subject to the following conditions:
                     </p>
                     <ul className="list-disc list-inside space-y-2">
                       <li>
@@ -160,11 +160,11 @@ export default function LetterOfIntentPage() {
                     </div>
                   </div>
                   <div className="space-y-4">
-                    <p className="font-semibold">For Danube Robotics:</p>
+                    <p className="font-semibold">For Drina Robotics:</p>
                     <div className="border-t-2 border-gray-300 pt-2">
                       <p>Marko Pavlović</p>
                       <p>CEO</p>
-                      <p>Danube Robotics</p>
+                      <p>Drina Robotics</p>
                       <p>Date: {today}</p>
                     </div>
                   </div>

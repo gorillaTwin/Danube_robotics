@@ -31,7 +31,7 @@ const blogPost = {
     </ul>
 
     <h2>The MILI Solution: A New Paradigm</h2>
-    <p>At Danube Robotics, we're proud to be part of this evolutionary journey. Our MILI robot represents the next generation of vehicle charging infrastructure - autonomous, mobile, and adaptive. Just as the early fuel dispensers brought convenience to motorists in the 1900s, MILI brings a new level of convenience to EV owners today.</p>
+    <p>At Drina Robotics, we're proud to be part of this evolutionary journey. Our MILI robot represents the next generation of vehicle charging infrastructure - autonomous, mobile, and adaptive. Just as the early fuel dispensers brought convenience to motorists in the 1900s, MILI brings a new level of convenience to EV owners today.</p>
 
     <h2>Key Advantages of Modern Mobile Charging</h2>
     <p>The contrast between early refueling infrastructure and modern mobile charging solutions like MILI highlights several key advancements:</p>

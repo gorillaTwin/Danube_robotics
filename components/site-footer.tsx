@@ -7,7 +7,7 @@ export function SiteFooter() {
         <div className="grid grid-cols-1 md:grid-cols-2 gap-8 mb-8">
           {/* Company Info Column */}
           <div>
-            <h2 className="text-3xl font-bold mb-8">Danube Robotics</h2>
+            <h2 className="text-3xl font-bold mb-8">Drina Robotics</h2>
             <div className="space-y-2 text-gray-300">
               <p>Belgrade, Republic of Serbia</p>
               <p>CEO: Marko Pavlović</p>
@@ -56,7 +56,7 @@ export function SiteFooter() {
 
         {/* Copyright */}
         <div className="border-t border-gray-800 pt-8">
-          <p className="text-gray-400">&copy; Danube Robotics. All rights reserved.</p>
+          <p className="text-gray-400">&copy; Drina Robotics. All rights reserved.</p>
         </div>
       </div>
     </footer>

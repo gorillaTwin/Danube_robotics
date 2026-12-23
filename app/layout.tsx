@@ -4,7 +4,7 @@ import { LanguageProvider } from "@/contexts/LanguageContext"
 import "./globals.css"
 
 export const metadata = {
-  title: "Danube Robotics",
+  title: "Drina Robotics",
   description:
     "We make affordable mobile robots for hotels, restaurants and parking lots. Our robots carry out inspections, deliver items, and bring EV charging to places where no chargers are installed.",
 }
