@@ -1,5 +1,6 @@
 "use client"
 import Link from "next/link"
+import { SimulationWindow } from "@/components/simulation-window"
 import { useLanguage } from "@/contexts/LanguageContext"
 
 export default function ProductPage() {
@@ -33,6 +34,7 @@ export default function ProductPage() {
           <section className="mt-16 space-y-6 border-t border-gray-200 pt-12">
             <h2 className="text-3xl font-bold">{t("serving.title")}</h2>
             <p className="text-lg leading-relaxed">{t("serving.description")}</p>
+            <SimulationWindow />
             <figure>
               <div className="relative aspect-[3/2] w-full overflow-hidden rounded-xl">
                 <img
